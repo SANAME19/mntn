@@ -1,0 +1,127 @@
+/*RESET*/
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+
+}
+/*LES CLASSES FONCTIONELLES*/
+
+
+
+/* Les classes focntionelles flex box */
+
+.flex {
+display:flex;
+flex-wrap:wrap;
+}
+
+/* alignement horizontale */
+.space-between {
+justify-content:space-between;
+}
+
+.space-around {
+justify-content:space-around;
+}
+
+.space-evenly {
+justify-content:space-evenly;
+}
+
+.justify-center {
+justify-content:center;
+}
+
+.flex-end {
+justify-content:flex-end;
+}
+
+.flex-start {
+justify-content:flex-start;
+}
+
+/* alignement verticale */
+
+.align-center {
+align-items:center;
+}
+
+.align-end{
+align-items:end;
+}
+
+/* Gap */
+
+.gap-12 {
+gap:12px;
+}
+
+
+ul li{
+    list-style: none;
+}
+
+.w-45{
+    width:45%;
+}
+
+.padding-top-60{
+    padding-top: 60px;
+}
+
+h2{
+  font-family: "Josefin Sans", sans-serif;
+}
+
+.section1{background-image:url(assets/banniere.jpg);
+    background-size:cover;
+    background-position:center;
+    background-repeat no-repeat ;
+    height:100vh;
+}
+
+ 
+.color{
+    color: white;
+}
+
+.margin-top{
+    margin-top: 300px;
+}
+
+.txt-white{
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
