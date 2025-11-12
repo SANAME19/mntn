@@ -66,6 +66,13 @@ ul li{
     width:45%;
 }
 
+.w-33{
+    width:33%;
+}
+
+
+
+
 .padding-top-60{
     padding-top: 60px;
 }
@@ -74,10 +81,11 @@ h2{
   font-family: "Josefin Sans", sans-serif;
 }
 
-.section1{background-image:url(assets/banniere.jpg);
+.section1{
+    background-image:url(assets/banniere.jpg);
     background-size:cover;
     background-position:center;
-    background-repeat no-repeat ;
+    background-repeat: no-repeat ;
     height:100vh;
 }
 
@@ -93,6 +101,12 @@ h2{
 .txt-white{
     color: white;
 }
+
+.txt-jaune{
+    color: rgb(173,147,61);
+
+}
+h3{font-size: 40px;}
 
 
 
